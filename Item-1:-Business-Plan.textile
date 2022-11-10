@@ -22,7 +22,7 @@ D. Teams
 !https://github.com/shailesh420/CS230/blob/eb8d76b480537b9afffa05536e31749a8467d5f1/DR.png!
 
 One potential competitor we can think of is Amazon Automated Cart (<a href="https://www.youtube.com/watch?v=miCGDT8L17c=YOUTUBE_VIDEO_ID_HERE
-" target="_blank"><img src="http://img.youtube.com/vi/YOUTUBE_VIDEO_ID_HERE/0.jpg"
+"target="_blank"><img src="http://img.youtube.com/vi/YOUTUBE_VIDEO_ID_HERE/"
 alt="Here is Demo Link" width="240" height="180" border="10" /></a>) which uses a similar approach, but this is used only in Amazon stores. We are thinking of developing our App, so that any stores and consumers can use the app as long as stores will have facilities to use robotic carts.
 
 F. Slogan:  Provide Reliable-Efficient Robotic Solution 
