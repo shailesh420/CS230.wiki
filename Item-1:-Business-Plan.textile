@@ -17,6 +17,7 @@ https://www.shasta.vc/
 
 D. Teams
 
+![image](https://user-images.githubusercontent.com/89152497/201022516-56746883-d0e7-4c4f-ba7b-acbc7e7141a7.png)
 
 
 One potential competitor we can think of is amazon automated cart (https://www.youtube.com/watch?v=miCGDT8L17c) which uses a similar approach, but this is used only in Amazon stores. We are thinking of developing our App, so that any stores and consumers can use the app as long as stores will have facilities to use robotic carts.
