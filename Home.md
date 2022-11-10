@@ -1,1 +1,1 @@
-Team Members: Alexander Banks, Arian Aryubi, Djavan Redic, Shailesh Sharavana
+Welcome to CS230 Class
