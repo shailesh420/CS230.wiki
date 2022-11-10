@@ -1,0 +1,1 @@
+“The goal of our company is to provide robotic solutions for various shopping stores which use      automated carts during shopping for home goods, food, or essential items. Customers can use the application along with the robotic cart to do their shopping conveniently and automatically.”
