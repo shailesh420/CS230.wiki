@@ -1,1 +1,1 @@
-# # **A. Company Name: EastBay Robotic Inc.**
+A. Company Name: EastBay Robotic Inc.
