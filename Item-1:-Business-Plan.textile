@@ -19,7 +19,6 @@ D. Teams
 
 !https://github.com/shailesh420/CS230/blob/131791e28dcf8fbc10e5ad8a0da538a84d1e0a4c/SH.png!
 
-!https://github.com/shailesh420/CS230/blob/4275dde228ad84470a3b90493f5de5dd5bee62fe/Team2.png!
 
 One potential competitor we can think of is amazon automated cart (https://www.youtube.com/watch?v=miCGDT8L17c) which uses a similar approach, but this is used only in Amazon stores. We are thinking of developing our App, so that any stores and consumers can use the app as long as stores will have facilities to use robotic carts.
 
