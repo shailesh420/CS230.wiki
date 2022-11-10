@@ -12,7 +12,8 @@ Growth and Advancement: We encourage and promote growth of our employees through
 B. Motivation: Our company's motivation is innovative, user friendly, easy to use and reliable product which helps society and motivates company employees to develop more innovation and deliver better- and high-quality products.
 
 C. Summary: Following are the summary of company's culture
-a.Culture of Innovation
+
+* a. Culture of Innovation
 b. Develop user friendly products
 c. Career Advance and growth
 d. Diversified culture
