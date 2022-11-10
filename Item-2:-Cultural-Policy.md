@@ -1,6 +1,6 @@
 A. Core Values: Our company core values are following:
 
-Client focused: Our company focuses on customer satisfaction, delivering high quality and robust applications, which helps customers to have a seamless shopping experience.
+**Client focused:** Our company focuses on customer satisfaction, delivering high quality and robust applications, which helps customers to have a seamless shopping experience.
 
 Integrity: Our company works with high integrity and uses industry best ethics practices. We strive to comply with state and federal regulations. We want to make sure all the products and services we develop are created based on industry standards.  
 
