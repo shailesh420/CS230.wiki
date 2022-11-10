@@ -1,1 +1,0 @@
-B. Long-Term Vision Statement
