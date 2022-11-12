@@ -17,6 +17,12 @@ D. Teams
 !https://github.com/shailesh420/CS230/blob/eb8d76b480537b9afffa05536e31749a8467d5f1/AA.png!
 !https://github.com/shailesh420/CS230/blob/eb8d76b480537b9afffa05536e31749a8467d5f1/DR.png!
 
+E. Strategy:
+
+We will use following OKR steps for OKRs in our company:
+
+!https://github.com/shailesh420/CS230/blob/c0952d789c2cce59f117942dbeb9dc7f914939ef/st.png!
+
 One potential competitor we can think of is Amazon Automated Cart ("Here is Demo Link":https://www.youtube.com/watch?v=miCGDT8L17c) which uses a similar approach, but this is used only in Amazon stores. We are thinking of developing our App, so that any stores and consumers can use the app as long as stores will have facilities to use robotic carts.
 
 F. Slogan:  Provide Reliable-Efficient Robotic Solution 
