@@ -13,7 +13,7 @@ C. External opportunities that exist: In the future, for the convenience of cust
 D. Teams
 
 !https://github.com/shailesh420/CS230/blob/131791e28dcf8fbc10e5ad8a0da538a84d1e0a4c/SH.png!
-!https://github.com/shailesh420/CS230/blob/131791e28dcf8fbc10e5ad8a0da538a84d1e0a4c/AB.png!
+!https://github.com/shailesh420/CS230/blob/12f47f78b93dd977860778e4165869c60fef7e33/AB.png!
 !https://github.com/shailesh420/CS230/blob/eb8d76b480537b9afffa05536e31749a8467d5f1/AA.png!
 !https://github.com/shailesh420/CS230/blob/eb8d76b480537b9afffa05536e31749a8467d5f1/DR.png!
 
