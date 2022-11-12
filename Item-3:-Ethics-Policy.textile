@@ -18,3 +18,4 @@ Core Items - The following are the core ethics items for our company:
 
 Board members: Following are board members for our company.
 
+!https://github.com/shailesh420/CS230/blob/d8a2c5d238905a611daa8b589fa0bb2273dd88f9/BM.png!
