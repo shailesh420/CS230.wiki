@@ -4,8 +4,8 @@ We are planning to invite volunteer customers who are willing to participate in 
 
 B. Priorities:
 Experimenting with open source software and calculating the costs to develop is the highest priority as it will determine future success and potential of the company. The following is the list of steps our company will take from start to finish.
-1. # Get the cross functional teams organized
-2. Get the cross functional teams organized
+    1. Get the cross functional teams organized
+    2. Get the cross functional teams organized
 3. Train the team as per process, user expectations
 4. Calculate the costs of product development and processing
 5. Write requirements and design the prototype
